@@ -115,6 +115,8 @@ Awesome Remote Work
 
 ## Law
 
+- [LLCformation.cc](https://llcformation.cc/non-us-founders) - Primary-source 2027 US LLC cost, EIN-without-SSN (IRS Form SS-4 rev. 12/2026), IRS Form 5472, and registered-agent comparison across all 50 states and DC for remote founders and cross-border advisors.
+
 ## Sponsor
 This repository is backed by [MindMac](https://mindmac.app), a user-friendly, fully customizable and **privacy-first** native app that enables seamless connection and effortless chatting with ChatGPT on macOS. It can be highly beneficial for your professional tasks. 
 
